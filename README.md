@@ -1,1 +1,22 @@
 # mon-premier-projet
+
+## Contexte
+Projet réalisé pour le TP « Utiliser GitHub pour gérer et suivre un projet informatique ».
+
+## Objectifs
+- Calculer automatiquement l'argent d'un porte-monnaie.
+- Gérer le solde d'un compte.
+- Suivre le développement avec Git et GitHub.
+
+## Fonctionnalités réalisées
+- Saisie du nombre de montants puis calcul du total.
+- Contrôle des erreurs de saisie.
+- Dépôt d'argent sur le compte, avec mise à jour des soldes.
+- Menu pour recommencer ou quitter.
+- Sauvegarde du solde du compte dans `solde.txt`.
+
+## Technologies utilisées
+Python 3, Git, GitHub.
+
+## Lancer le programme
+    python main.py

@@ -33,3 +33,18 @@ def compter_porte_monnaie():
     for i in range(nombre):
         total = total + demander_montant("Montant " + str(i + 1) + " : ")
     return round(total, 2)
+
+
+def charger_solde():
+    """Lit le solde enregistre, ou renvoie None s'il n'y en a pas."""
+    try:
+        with open("solde.txt") as fichier:
+            return float(fichier.read())
+    except (FileNotFoundError, ValueError):
+        return None
+
+
+def sauvegarder_solde(solde):
+    """Enregistre le solde du compte."""
+    with open("solde.txt", "w") as fichier:
+        fichier.write(str(solde))

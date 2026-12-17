@@ -1,7 +1,10 @@
-from fonctions import compter_porte_monnaie, demander_montant
+from fonctions import compter_porte_monnaie, demander_montant, charger_solde, sauvegarder_solde
 
 total = compter_porte_monnaie()
-solde = demander_montant("Combien as-tu deja sur ton compte ? ")
+solde = charger_solde()
+if solde is None:
+    solde = demander_montant("Combien as-tu deja sur ton compte ? ")
+    sauvegarder_solde(solde)
 
 while True:
     print(f"\nPorte-monnaie : {total:.2f} euros | Compte : {solde:.2f} euros")
@@ -15,6 +18,7 @@ while True:
         if depot <= total:
             total = round(total - depot, 2)
             solde = round(solde + depot, 2)
+            sauvegarder_solde(solde)
         else:
             print("Tu n'as pas assez dans ton porte-monnaie.")
     elif choix == "2":

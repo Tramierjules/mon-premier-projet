@@ -18,5 +18,8 @@ Projet réalisé pour le TP « Utiliser GitHub pour gérer et suivre un projet i
 ## Technologies utilisées
 Python 3, Git, GitHub.
 
-## Lancer le programme
-    python src/main.py
+## Ouvrir et lancer le programme
+1. Installer Python 3.
+2. Télécharger le projet (Code, puis Download ZIP) et le décompresser.
+3. Ouvrir le dossier dans Visual Studio Code.
+4. Dans le terminal, taper : python src/main.py

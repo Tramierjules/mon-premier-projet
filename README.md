@@ -19,4 +19,4 @@ Projet réalisé pour le TP « Utiliser GitHub pour gérer et suivre un projet i
 Python 3, Git, GitHub.
 
 ## Lancer le programme
-    python main.py
+    python src/main.py
